@@ -15,6 +15,7 @@ Notebook: `eye_tracking_ai_vs_real_images.ipynb`
 - **Findings:** high performers scanned in an exploratory way (gaze entropy about 71–73% of maximum), stayed physiologically calm (pupil difference 0.08 mm), and revisited the **face region** most, which is where AI artefacts appear.
 
 ## Research Question 2: Gender & Optical Illusions
+Notebook: `optical_illusion_gender_analysis.ipynb`
 - AOI (area-of-interest) hits across 6 illusions, compared with t-tests: significant gender differences were found (p < 0.05). Males showed broader gaze coverage.
 - A Random Forest with SMOTE on per-participant AOI features predicted gender with 65% test accuracy. That is no better than always guessing the majority class, and female recall was only 17%. This is limited by the small, imbalanced sample (58 males vs 27 females).
 
