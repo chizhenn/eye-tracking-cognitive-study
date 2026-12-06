@@ -4,7 +4,7 @@ A cognitive science study using Tobii Pro eye-tracking data from 85+ participant
 1. How do the few people who spot hard AI-generated images look at them?
 2. Do men and women view optical illusions differently, and can gaze data predict gender?
 
-Cognitive Science group project. My role was project lead: planning, coordination, and aligning the analysis with the research questions.
+Cognitive Science group project. 
 
 **Tech stack:** Python, pandas, NumPy, SciPy, scikit-learn, imbalanced-learn (SMOTE), Matplotlib, Seaborn, Tobii Pro Lab
 
